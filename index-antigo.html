@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head><link rel="icon" type="image/png" href="Imagem/favicon.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forja | Impressão 3D, Projetos e Usinagem</title>
+    <meta name="description" content="A Forja transforma ideias em realidade através da engenharia de produção, projetos metalúrgicos e impressão 3D de alta qualidade.">
+    <link rel="stylesheet" href="style.css?v=33">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- ===== LOGO GIGANTE E CONTATOS FIXOS NA ESQUERDA ===== -->
+    <div class="fixed-giant-logo">
+        <div class="fixed-logo-glow"></div>
+        <img src="Imagem/IMG_6574.PNG" alt="Símbolo Forja" class="giant-logo-img">
+        
+        <div class="fixed-contact-cards">
+            <a href="https://wa.me/5514996811628" target="_blank" rel="noopener" class="contact-card" id="contact-whatsapp">
+                <div class="contact-card-icon whatsapp">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </div>
+                <div class="contact-card-info">
+                    <h4>WhatsApp</h4>
+                    <span>(14) 99681-1628</span>
+                </div>
+                <i class="fa-solid fa-arrow-up-right-from-square contact-card-arrow"></i>
+            </a>
+            <a href="https://www.instagram.com/_Forja_3D" target="_blank" rel="noopener" class="contact-card" id="contact-instagram">
+                <div class="contact-card-icon instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </div>
+                <div class="contact-card-info">
+                    <h4>Instagram</h4>
+                    <span>@_Forja_3D</span>
+                </div>
+                <i class="fa-solid fa-arrow-up-right-from-square contact-card-arrow"></i>
+            </a>
+            <a href="mailto:Forja3dprojetos@gmail.com" class="contact-card" id="contact-email">
+                <div class="contact-card-icon email">
+                    <i class="fa-solid fa-envelope"></i>
+                </div>
+                <div class="contact-card-info">
+                    <h4>E-mail</h4>
+                    <span>Forja3dprojetos@gmail.com</span>
+                </div>
+                <i class="fa-solid fa-arrow-up-right-from-square contact-card-arrow"></i>
+            </a>
+        </div>
+    </div>
+
+    <!-- ===== HEADER ===== -->
+    <header class="header" id="header">
+        <div class="container header-inner">
+            <a href="#home" class="logo" aria-label="Forja - Página Inicial">
+                <img src="Imagem/IMG_6574.PNG" alt="Logo Forja" class="logo-img">
+                <span class="logo-text">FORJA</span>
+            </a>
+            <nav class="nav" id="nav" aria-label="Menu principal">
+                <ul>
+                    <li><a href="index.html" class="nav-link active">Home</a></li>
+                    <li><a href="ferramenta.html" class="nav-link">Usinagem</a></li>
+                    <li><a href="impressao-3d.html" class="nav-link">Impressão 3D</a></li>
+                    <li><a href="Painel.html" class="nav-link cta-link">Acesso</a></li>
+                </ul>
+            </nav>
+            <button class="mobile-toggle" id="mobile-toggle" aria-label="Abrir menu" aria-expanded="false">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- O resto do site fica em um wrapper para garantir que fique sobre o logo de fundo se necessário, mas o layout principal usa margem na esquerda no desktop -->
+    <div class="main-content-wrapper">
+        <!-- ===== HERO ===== -->
+        <section id="home" class="hero">
+            <div class="hero-bg">
+                <div class="hero-particles" id="particles"></div>
+                <div class="hero-gradient"></div>
+            </div>
+            <div class="hero-content">
+                <div class="hero-badge">Impressão 3D &bull; Projetos &bull; Usinagem</div>
+                <h1 class="hero-title">
+                    <span class="hero-title-line">Transformamos</span>
+                    <span class="hero-title-line accent">ideias em realidade</span>
+                </h1>
+                <p class="hero-subtitle">Soluções robustas em engenharia de produção, projetos metalúrgicos personalizados e manufatura aditiva de alta precisão.</p>
+                <div class="hero-actions">
+                    <a href="ferramenta.html" class="btn btn-ghost">
+                        <i class="fa-solid fa-wrench"></i>
+                        <span>Usinagem</span>
+                    </a>
+                    <a href="impressao-3d.html" class="btn btn-ghost">
+                        <i class="fa-solid fa-cube"></i>
+                        <span>Impressão 3D</span>
+                    </a>
+                    <a href="projeto.html" class="btn btn-ghost">
+                        <i class="fa-solid fa-compass-drafting"></i>
+                        <span>Projetos</span>
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number" id="service-customer-counter" data-target="150">0</span><span class="stat-suffix">+</span>
+                        <span class="stat-label">Serviço ao cliente</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <span class="stat-number" data-target="98">0</span><span class="stat-suffix">%</span>
+                        <span class="stat-label">Satisfação</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <span class="stat-number" data-target="3">0</span>
+                        <span class="stat-label">Especialidades</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-scroll-indicator">
+                <span>Scroll</span>
+                <div class="scroll-line"></div>
+            </div>
+        </section>
+
+        <!-- ===== CAROUSEL / GALERIA ===== -->
+        <section class="gallery-carousel-section" id="site-gallery" style="display: none; padding: 4rem 2rem; background: var(--bg-secondary);">
+            <div class="container">
+                <h2 class="section-title">
+                    <i class="fa-solid fa-camera-retro" style="color: var(--accent); margin-right: 0.5rem;"></i>
+                    Galeria e Destaques
+                </h2>
+                <p class="section-subtitle">Acompanhe nossos últimos trabalhos e novidades.</p>
+                <div class="carousel-wrapper" style="position: relative; max-width: 900px; margin: 2rem auto; overflow: hidden; border-radius: 12px; box-shadow: 0 15px 35px rgba(0,0,0,0.3);">
+                    <div class="carousel-track" id="carousel-track" style="display: flex; transition: transform 0.5s ease-in-out;">
+                        <!-- Dynamic slides -->
+                    </div>
+                    <button class="carousel-btn prev" id="carousel-prev" style="position: absolute; top: 50%; left: 1rem; transform: translateY(-50%); background: rgba(0,0,0,0.6); color: #fff; border: none; width: 40px; height: 40px; border-radius: 50%; cursor: pointer; z-index: 10;"><i class="fa-solid fa-chevron-left"></i></button>
+                    <button class="carousel-btn next" id="carousel-next" style="position: absolute; top: 50%; right: 1rem; transform: translateY(-50%); background: rgba(0,0,0,0.6); color: #fff; border: none; width: 40px; height: 40px; border-radius: 50%; cursor: pointer; z-index: 10;"><i class="fa-solid fa-chevron-right"></i></button>
+                    <div class="carousel-indicators" id="carousel-indicators" style="position: absolute; bottom: 1rem; left: 50%; transform: translateX(-50%); display: flex; gap: 0.5rem; z-index: 10;">
+                        <!-- Dots -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== ABOUT ===== -->
+        <section id="sobre" class="about section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Quem Somos</span>
+                    <h2 class="section-title">Sobre a <span class="accent">Forja</span></h2>
+                </div>
+                <div class="about-grid">
+                    <div class="about-text reveal">
+                        <p class="about-lead">Onde a engenharia tradicional encontra a manufatura do futuro.</p>
+                        <p>Especializados em Projetos, Usinagem e Impressão 3D, também fornecemos ferramentas de corte e usinagem de alta qualidade para garantir máxima produtividade. Criamos soluções sob medida com precisão e resistência para o mercado corporativo e industrial. Moldamos suas ideias com a qualidade e a durabilidade que o seu negócio exige.</p>
+                        <div class="about-features">
+                            <div class="about-feature">
+                                <div class="feature-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+                                <div>
+                                    <h4>Ferramentas de usinagem</h4>
+                                    <p>Qualidade, Durabilidade, Custo benefício</p>
+                                </div>
+                            </div>
+                            <div class="about-feature">
+                                <div class="feature-icon"><i class="fa-solid fa-cubes"></i></div>
+                                <div>
+                                    <h4>Impressão 3D</h4>
+                                    <p>Qualidade, diversificação</p>
+                                </div>
+                            </div>
+                            <div class="about-feature">
+                                <div class="feature-icon"><i class="fa-solid fa-pen-ruler"></i></div>
+                                <div>
+                                    <h4>Projetos</h4>
+                                    <p>Projetos Técnicos, 3D/2D</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-visual reveal">
+                        <div class="about-card-stack">
+                            <div class="about-card card-1">
+                                <i class="fa-solid fa-gear"></i>
+                                <span>Engenharia</span>
+                            </div>
+                            <div class="about-card card-2">
+                                <i class="fa-solid fa-fire-flame-curved"></i>
+                                <span>Metalurgia</span>
+                            </div>
+                            <div class="about-card card-3">
+                                <i class="fa-solid fa-cube"></i>
+                                <span>Impressão 3D</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== CAROUSEL / GALERIA ===== -->
+        <section class="gallery-carousel-section" id="site-gallery" style="display: none; padding: 4rem 2rem; background: var(--bg-secondary);">
+            <div class="container">
+                <h2 class="section-title">
+                    <i class="fa-solid fa-camera-retro" style="color: var(--accent); margin-right: 0.5rem;"></i>
+                    Galeria e Destaques
+                </h2>
+                <p class="section-subtitle">Acompanhe nossos últimos trabalhos e novidades.</p>
+                <div class="carousel-wrapper" style="position: relative; max-width: 900px; margin: 2rem auto; overflow: hidden; border-radius: 12px; box-shadow: 0 15px 35px rgba(0,0,0,0.3);">
+                    <div class="carousel-track" id="carousel-track" style="display: flex; transition: transform 0.5s ease-in-out;">
+                        <!-- Dynamic slides -->
+                    </div>
+                    <button class="carousel-btn prev" id="carousel-prev" style="position: absolute; top: 50%; left: 1rem; transform: translateY(-50%); background: rgba(0,0,0,0.6); color: #fff; border: none; width: 40px; height: 40px; border-radius: 50%; cursor: pointer; z-index: 10;"><i class="fa-solid fa-chevron-left"></i></button>
+                    <button class="carousel-btn next" id="carousel-next" style="position: absolute; top: 50%; right: 1rem; transform: translateY(-50%); background: rgba(0,0,0,0.6); color: #fff; border: none; width: 40px; height: 40px; border-radius: 50%; cursor: pointer; z-index: 10;"><i class="fa-solid fa-chevron-right"></i></button>
+                    <div class="carousel-indicators" id="carousel-indicators" style="position: absolute; bottom: 1rem; left: 50%; transform: translateX(-50%); display: flex; gap: 0.5rem; z-index: 10;">
+                        <!-- Dots -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== SERVICES ===== -->
+        <section id="servicos" class="services section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">O Que Fazemos</span>
+                    <h2 class="section-title">Nossos <span class="accent">Serviços</span></h2>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card reveal" id="service-3d">
+                        <div class="service-card-glow"></div>
+                        <div class="service-icon">
+                            <i class="fa-solid fa-cubes"></i>
+                        </div>
+                        <div class="service-number">01</div>
+                        <h3>Impressão 3D e Personalizados</h3>
+                        <p>Fabricação de protótipos, peças finais, brindes corporativos e chaveiros exclusivos com alta precisão dimensional e excelente acabamento. Unimos a resistência da tecnologia FDM à riqueza de detalhes da Resina para entregar desde componentes industriais até peças personalizadas feitas sob medida para você ou sua empresa.</p>
+                        <ul class="service-tags">
+                            <li>Prototipagem &amp; Peças</li>
+                            <li>FDM &amp; Resina</li>
+                            <li>Brindes &amp; Chaveiros</li>
+                        </ul>
+                    </div>
+                    <div class="service-card reveal" id="service-desenho">
+                        <div class="service-card-glow"></div>
+                        <div class="service-icon">
+                            <i class="fa-solid fa-compass-drafting"></i>
+                        </div>
+                        <div class="service-number">02</div>
+                        <h3>Desenho Técnico</h3>
+                        <p>Modelagem 3D e detalhamento de componentes mecânicos de acordo com as normas técnicas vigentes. Entregamos o projeto executivo completo, com todas as vistas, cotas e especificações prontas para o chão de fábrica e processos de usinagem.</p>
+                        <ul class="service-tags">
+                            <li>Modelagem 3D CAD</li>
+                            <li>Detalhamento Técnico</li>
+                            <li>Projeto Executivo</li>
+                        </ul>
+                    </div>
+                    <div class="service-card reveal" id="service-ferramentas">
+                        <div class="service-card-glow"></div>
+                        <div class="service-icon">
+                            <i class="fa-solid fa-screwdriver-wrench"></i>
+                        </div>
+                        <div class="service-number">03</div>
+                        <h3>Ferramentas de Usinagem</h3>
+                        <p>Fornecimento de ferramentas de corte de alta performance e máxima durabilidade para o seu processo de fabricação. Trabalhamos com uma linha selecionada sob rigorosos padrões de qualidade, garantindo precisão geométrica e alta resistência ao desgaste extremo. A solução ideal para aumentar a produtividade no seu chão de fábrica, reduzir paradas de máquina e garantir um acabamento impecável em cada peça.</p>
+                        <ul class="service-tags">
+                            <li>Ferramentas de Corte</li>
+                            <li>Alta Performance</li>
+                            <li>Máxima Produtividade</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== CAROUSEL / GALERIA ===== -->
+        <section class="gallery-carousel-section" id="site-gallery" style="display: none; padding: 4rem 2rem; background: var(--bg-secondary);">
+            <div class="container">
+                <h2 class="section-title">
+                    <i class="fa-solid fa-camera-retro" style="color: var(--accent); margin-right: 0.5rem;"></i>
+                    Galeria e Destaques
+                </h2>
+                <p class="section-subtitle">Acompanhe nossos últimos trabalhos e novidades.</p>
+                <div class="carousel-wrapper" style="position: relative; max-width: 900px; margin: 2rem auto; overflow: hidden; border-radius: 12px; box-shadow: 0 15px 35px rgba(0,0,0,0.3);">
+                    <div class="carousel-track" id="carousel-track" style="display: flex; transition: transform 0.5s ease-in-out;">
+                        <!-- Dynamic slides -->
+                    </div>
+                    <button class="carousel-btn prev" id="carousel-prev" style="position: absolute; top: 50%; left: 1rem; transform: translateY(-50%); background: rgba(0,0,0,0.6); color: #fff; border: none; width: 40px; height: 40px; border-radius: 50%; cursor: pointer; z-index: 10;"><i class="fa-solid fa-chevron-left"></i></button>
+                    <button class="carousel-btn next" id="carousel-next" style="position: absolute; top: 50%; right: 1rem; transform: translateY(-50%); background: rgba(0,0,0,0.6); color: #fff; border: none; width: 40px; height: 40px; border-radius: 50%; cursor: pointer; z-index: 10;"><i class="fa-solid fa-chevron-right"></i></button>
+                    <div class="carousel-indicators" id="carousel-indicators" style="position: absolute; bottom: 1rem; left: 50%; transform: translateX(-50%); display: flex; gap: 0.5rem; z-index: 10;">
+                        <!-- Dots -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== CONTACT ===== -->
+        <section id="contato" class="contact section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Vamos Conversar</span>
+                    <h2 class="section-title">Entre em <span class="accent">Contato</span></h2>
+                    <p class="section-subtitle">Tire o seu projeto do papel! Estamos prontos para transformar sua ideia em realidade.</p>
+                </div>
+                <div class="contact-grid">
+                    <div class="contact-form-wrapper reveal">
+                        <form class="contact-form" id="contact-form" action="https://api.web3forms.com/submit" method="POST">
+                            <input type="hidden" name="access_key" value="ac1de02b-7ad8-450a-8868-2d3b05e5835d">
+                            <input type="hidden" name="subject" value="Novo Contato do Site - Forja!">
+                            <input type="hidden" name="redirect" value="https://lucasborsolli996811-sketch.github.io/SITE-FORJA/index.html?sent=true">
+                            <input type="checkbox" name="botcheck" style="display: none;">
+                            <div class="form-group">
+                                <label for="name">Nome</label>
+                                <input type="text" id="name" name="name" placeholder="Seu nome completo" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">E-mail</label>
+                                <input type="email" id="email" name="email" placeholder="seu@email.com" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="service">Serviço</label>
+                                <select id="service" name="service" required>
+                                    <option value="" disabled selected>Selecione um serviço</option>
+                                    <option value="impressao3d">Impressão 3D</option>
+                                    <option value="desenho">Desenho Técnico</option>
+                                    <option value="metalurgia">Projetos Metalúrgicos</option>
+                                    <option value="outro">Outro</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Mensagem</label>
+                                <textarea id="message" name="message" rows="4" placeholder="Descreva seu projeto..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-full" id="submit-btn">
+                                <span>Enviar Mensagem</span>
+                                <i class="fa-solid fa-paper-plane"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== CAROUSEL / GALERIA ===== -->
+        <section class="gallery-carousel-section" id="site-gallery" style="display: none; padding: 4rem 2rem; background: var(--bg-secondary);">
+            <div class="container">
+                <h2 class="section-title">
+                    <i class="fa-solid fa-camera-retro" style="color: var(--accent); margin-right: 0.5rem;"></i>
+                    Galeria e Destaques
+                </h2>
+                <p class="section-subtitle">Acompanhe nossos últimos trabalhos e novidades.</p>
+                <div class="carousel-wrapper" style="position: relative; max-width: 900px; margin: 2rem auto; overflow: hidden; border-radius: 12px; box-shadow: 0 15px 35px rgba(0,0,0,0.3);">
+                    <div class="carousel-track" id="carousel-track" style="display: flex; transition: transform 0.5s ease-in-out;">
+                        <!-- Dynamic slides -->
+                    </div>
+                    <button class="carousel-btn prev" id="carousel-prev" style="position: absolute; top: 50%; left: 1rem; transform: translateY(-50%); background: rgba(0,0,0,0.6); color: #fff; border: none; width: 40px; height: 40px; border-radius: 50%; cursor: pointer; z-index: 10;"><i class="fa-solid fa-chevron-left"></i></button>
+                    <button class="carousel-btn next" id="carousel-next" style="position: absolute; top: 50%; right: 1rem; transform: translateY(-50%); background: rgba(0,0,0,0.6); color: #fff; border: none; width: 40px; height: 40px; border-radius: 50%; cursor: pointer; z-index: 10;"><i class="fa-solid fa-chevron-right"></i></button>
+                    <div class="carousel-indicators" id="carousel-indicators" style="position: absolute; bottom: 1rem; left: 50%; transform: translateX(-50%); display: flex; gap: 0.5rem; z-index: 10;">
+                        <!-- Dots -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== FOOTER ===== -->
+        <footer class="footer">
+            <div class="container footer-inner">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <img src="Imagem/IMG_6574.PNG" alt="Logo Forja" class="logo-img">
+                        <span class="logo-text">FORJA</span>
+                    </div>
+                    <p>Impressão 3D, Projetos e Usinagem</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#sobre">Sobre</a>
+                    <a href="#servicos">Serviços</a>
+                    <a href="#contato">Contato</a>
+                </div>
+                <div class="footer-social">
+                    <a href="https://www.instagram.com/_Forja_3D" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://wa.me/5514996811628" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                    <a href="mailto:Forja3dprojetos@gmail.com" aria-label="E-mail"><i class="fa-solid fa-envelope"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 FORJA. Todos os direitos reservados.</p>
+            </div>
+        </footer>
+    </div> <!-- Fim do main-content-wrapper -->
+
+    <!-- ===== WHATSAPP FAB ===== -->
+    <a href="https://wa.me/5514996811628" target="_blank" rel="noopener" class="whatsapp-fab" id="whatsapp-fab" aria-label="Fale conosco pelo WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore-compat.js"></script>
+    <script src="data.js?v=73"></script>
+    <script src="script.js?v=36"></script>
+</body>
+</html>
+
+
+
+
+
